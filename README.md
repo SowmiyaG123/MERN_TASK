@@ -62,8 +62,7 @@ MERN_TASK/
 
 ## ⚡ Setup Instructions
 
-### 1. Clone the Repository
-
+1. Clone the Repository
 ```bash
 git clone https://github.com/your-username/simple-dashboard.git
 cd simple-dashboard
@@ -85,4 +84,5 @@ npm start
 Screenshots
 ```
 <img width="1888" height="875" alt="Screenshot 2025-09-25 123235" src="https://github.com/user-attachments/assets/7345a5d2-f556-4593-af73-b9569e7f8c19" />
-<img width="1871" height="906" alt="Screenshot 2025-09-25 123249" src="https://github.com/user-attachments/assets/ec377306-4595-4351-8662-5298adcb7205" />
+
+<img width="1871" height="484" alt="Screenshot 2025-09-25 123249" src="https://github.com/user-attachments/assets/a212ab16-fea1-4a31-9149-e1bdbfc0c8f0" />
